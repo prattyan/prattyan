@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prattyanghosh.xyz">
+  <a href="https://prattyan.xyz">
     <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit-111111?style=for-the-badge" />
   </a>
   <a href="https://www.linkedin.com/in/prattyanghosh">
